@@ -1,6 +1,8 @@
-# Landing producto
+# DanzApp
 
-Página que simula la página de aterrizaje de un producto ficticio
+La aplicación que te ayuda a fidelizar a tus alumnos en un solo lugar mientras tú solo te dedicar a bailar y enseñarles
+
+**Sitio en producción:** [landing-producto-eight.vercel.app](https://landing-producto-eight.vercel.app/)
 
 ## Herramientas
 
@@ -16,8 +18,8 @@ Página que simula la página de aterrizaje de un producto ficticio
 Necesitas tener instalados Node.js y pnpm.
 
 ```bash
-git clone git@github.com:orlas135/hola-vercel.git
-cd hola-vercel
+git clone git@github.com:orlas135/landing-producto.git
+cd landing-producto
 pnpm install
 pnpm run dev
 ```
