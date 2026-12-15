@@ -20,13 +20,13 @@
 /* Paleta: modo oscuro, cuando el sistema lo pide */
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-fondo: #121211;
-    --color-superficie: #1c1b19;
-    --color-borde: #34322e;
-    --color-texto: #ecebe8;
-    --color-texto-suave: #a8a59e;
-    --color-acento: #7fb5ba;
-    --color-sobre-acento: #121211;
+    --color-fondo: #454040;
+    --color-superficie: #4d4848;
+    --color-borde: #6a6464;
+    --color-texto: #f5f4f2;
+    --color-texto-suave: #c9c5bf;
+    --color-acento: #96c7cc;
+    --color-sobre-acento: #1f1c1c;
   }
 }
 
