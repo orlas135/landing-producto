@@ -1,0 +1,79 @@
+/* Paleta: modo claro (por defecto) */
+:root {
+  color-scheme: light dark;
+
+  --color-fondo: #fafaf9;
+  --color-superficie: #f1f0ee;
+  --color-borde: #dedcd7;
+  --color-texto: #1c1b19;
+  --color-texto-suave: #5c5a55;
+  --color-acento: #2f5d62;
+  --color-sobre-acento: #ffffff;
+
+  --espacio-1: 0.5rem;
+  --espacio-2: 1rem;
+  --espacio-3: 1.5rem;
+  --espacio-4: 2.5rem;
+  --radio: 0.5rem;
+}
+
+/* Paleta: modo oscuro, cuando el sistema lo pide */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-fondo: #121211;
+    --color-superficie: #1c1b19;
+    --color-borde: #34322e;
+    --color-texto: #ecebe8;
+    --color-texto-suave: #a8a59e;
+    --color-acento: #7fb5ba;
+    --color-sobre-acento: #121211;
+  }
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  margin: 0;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--espacio-2);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--color-acento);
+}
+
+a:hover {
+  color: var(--color-texto);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-acento);
+  outline-offset: 3px;
+}
