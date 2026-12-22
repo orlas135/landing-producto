@@ -168,7 +168,6 @@ a:hover {
 
 .hero__actions {
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
   gap: var(--space-4);
 }
