@@ -196,3 +196,28 @@ a:hover {
 .btn--secondary:hover {
   border-color: var(--accent-primary);
 }
+
+.section {
+  padding: 4rem 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.features__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 4rem;
+}
+
+.card {
+  flex: 1 1 16rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  transition: color 0.9s ease;
+}
+
+.card:hover {
+  border-color: var(--accent-primary);
+}
