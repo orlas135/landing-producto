@@ -8,6 +8,7 @@
 
   --bg-primary: #f8fafc;
   --bg-surface: #ffffff;
+  --bg-tint: #e0f2fe;
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --text-on-accent: #ffffff;
@@ -31,6 +32,7 @@
   :root {
     --bg-primary: #0b0d12;
     --bg-surface: #131722;
+    --bg-tint: #16263a;
     --text-primary: #f3f4f6;
     --text-secondary: #9ca3af;
     --text-on-accent: #0b0d12;
@@ -205,9 +207,8 @@ a:hover {
 
 .features__list {
   display: flex;
-  flex-direction: row;
   flex-wrap: wrap;
-  gap: 0.9rem;
+  gap: 1rem;
 }
 
 .card {
@@ -221,4 +222,20 @@ a:hover {
 
 .card:hover {
   border-color: var(--accent-primary);
+}
+
+.cta {
+  background-image: linear-gradient(180deg, var(--bg-primary) 40%, var(--bg-tint));
+}
+
+.cta__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+.cta__description {
+  max-width: 60ch;
 }
