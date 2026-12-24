@@ -143,10 +143,10 @@ a:hover {
   color: var(--text-secondary);
   text-decoration: none;
   transition: color 0.2s ease;
+}
 
-  &:hover {
-    color: var(--text-primary);
-  }
+.nav__link:hover {
+  color: var(--text-primary);
 }
 
 .hero {
@@ -225,7 +225,7 @@ a:hover {
 }
 
 .cta {
-  background-image: linear-gradient(180deg, var(--bg-primary) 40%, var(--bg-tint));
+  background-image: linear-gradient(180deg, var(--bg-primary) %, var(--bg-tint));
 }
 
 .cta__content {
